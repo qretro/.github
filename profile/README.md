@@ -22,7 +22,7 @@ QRetro runs a Model Context Protocol server, so Claude, Claude Code, Cursor, VS 
 claude mcp add --transport http qretro https://mcp.qretro.com
 ```
 
-→ [`mcp-server`](https://github.com/Qretro/mcp-server) · [Setup guide](https://qretro.com/docs/mcp) · [What it does](https://qretro.com/mcp)
+→ [`mcp-server`](https://github.com/qretro/mcp-server) · [Setup guide](https://qretro.com/docs/mcp) · [What it does](https://qretro.com/mcp)
 
 ### Coming from another tool
 
